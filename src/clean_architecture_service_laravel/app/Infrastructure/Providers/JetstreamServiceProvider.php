@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Providers;
+namespace App\Infrastructure\Providers;
 
 use App\Actions\Jetstream\DeleteUser;
 use Illuminate\Support\Facades\Vite;
