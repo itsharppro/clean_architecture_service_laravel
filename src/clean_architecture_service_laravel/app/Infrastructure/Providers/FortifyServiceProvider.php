@@ -2,10 +2,10 @@
 
 namespace App\Infrastructure\Providers;
 
-use App\Actions\Fortify\CreateNewUser;
-use App\Actions\Fortify\ResetUserPassword;
-use App\Actions\Fortify\UpdateUserPassword;
-use App\Actions\Fortify\UpdateUserProfileInformation;
+use App\Infrastructure\Identity\Fortify\CreateNewUser;
+use App\Infrastructure\Identity\Fortify\ResetUserPassword;
+use App\Infrastructure\Identity\Fortify\UpdateUserPassword;
+use App\Infrastructure\Identity\Fortify\UpdateUserProfileInformation;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\RateLimiter;

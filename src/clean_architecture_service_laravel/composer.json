@@ -1,10 +1,44 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "itsharppro/clean-architecture-service-laravel",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Laravel 11 service template built on Clean Architecture (Domain, Application, Infrastructure, Presentation) with a sample Task module, Sanctum API, Jetstream and Inertia/Vue. By IT#Pro Software Development (itsharppro.com).",
+    "keywords": [
+        "laravel",
+        "clean-architecture",
+        "ddd",
+        "domain-driven-design",
+        "hexagonal-architecture",
+        "ports-and-adapters",
+        "cqrs",
+        "php",
+        "service-template",
+        "jetstream",
+        "inertia",
+        "sanctum",
+        "itsharppro"
+    ],
+    "homepage": "https://github.com/itsharppro/clean_architecture_service_laravel",
     "license": "MIT",
+    "authors": [
+        {
+            "name": "IT#Pro Software Development",
+            "email": "info@itsharppro.com",
+            "homepage": "https://itsharppro.com",
+            "role": "Founder and maintainer"
+        },
+        {
+            "name": "Andrii Voznesenskyi",
+            "email": "voznesenskijandrej5@gmail.com",
+            "homepage": "https://github.com/SaintAngeLs",
+            "role": "Author and lead developer"
+        }
+    ],
+    "support": {
+        "email": "info@itsharppro.com",
+        "issues": "https://github.com/itsharppro/clean_architecture_service_laravel/issues",
+        "source": "https://github.com/itsharppro/clean_architecture_service_laravel"
+    },
     "require": {
         "php": "^8.2",
         "inertiajs/inertia-laravel": "^1.0",
@@ -26,10 +60,6 @@
     "autoload": {
         "psr-4": {
             "App\\": "app/",
-            "App\\Domain\\": "app/Domain/",
-            "App\\Application\\": "app/Application/",
-            "App\\Infrastructure\\": "app/Infrastructure/",
-            "App\\Presentation\\": "app/Presentation/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
         }
